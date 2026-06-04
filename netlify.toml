@@ -1,9 +1,9 @@
-# Winbook MVP proposal portal — static deploy
-# https://docs.netlify.com/configure-builds/file-based-configuration/
+# Winbook MVP proposal portal — static deploy (root index.html)
+# GitHub Pages: Settings → Pages → Deploy from branch main, folder / (root)
 
 [build]
   command = "python3 scripts/build_nsc_explainer_html.py"
-  publish = "docs/nsc"
+  publish = "."
 
 [build.environment]
   PYTHON_VERSION = "3.12"

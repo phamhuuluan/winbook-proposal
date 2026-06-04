@@ -233,7 +233,7 @@ Cập nhật lần cuối: **{TODAY}** (script `scripts/sync_nsc_from_brd.py`).
 - [Risks & Mitigation](10-risks-mitigation.md)
 - [Case Study](11-case-study.md)
 - [Gap Analysis vs bản NSC cũ](BRD-Ver4-Gap-Analysis.md)
-- [HTML giải thích](nsc-winbook-he-thong-giai-thich.html) — build: `python3 scripts/build_nsc_explainer_html.py`
+- [HTML giải thích](../../index.html) — build: `python3 scripts/build_nsc_explainer_html.py`
 
 ## Ghi chú chuyển đổi
 

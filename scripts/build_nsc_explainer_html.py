@@ -83,7 +83,7 @@ def _roadmap_data() -> dict:
 
 ROOT = Path(__file__).resolve().parents[1]
 NSC_DIR = ROOT / "docs" / "nsc"
-OUT = NSC_DIR / "nsc-winbook-he-thong-giai-thich.html"
+OUT = ROOT / "index.html"
 
 README_SKIP_H2 = frozenset({"nguồn", "ghi-chú-chuyển-đổi", "nội-dung-proposal", "mục-lục"})
 
@@ -2100,10 +2100,7 @@ def main():
 </html>"""
 
     OUT.write_text(html_doc, encoding="utf-8")
-    index = NSC_DIR / "index.html"
-    index.write_text(html_doc, encoding="utf-8")
     print(f"Wrote {OUT} ({len(html_doc):,} bytes)")
-    print(f"Wrote {index} (Netlify entry)")
 
 
 if __name__ == "__main__":

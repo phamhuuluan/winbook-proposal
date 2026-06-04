@@ -2,6 +2,8 @@
 
 Đề xuất triển khai nền tảng **Winbook Web MVP**.
 
+**Proposal portal (web):** [`index.html`](../../index.html) ở root repo — build: `python3 scripts/build_nsc_explainer_html.py`
+
 ## Tóm tắt đề xuất
 
 | Hạng mục | Giá trị |
