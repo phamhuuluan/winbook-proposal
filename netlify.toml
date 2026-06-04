@@ -1,0 +1,21 @@
+# Winbook MVP proposal portal — static deploy
+# https://docs.netlify.com/configure-builds/file-based-configuration/
+
+[build]
+  command = "python3 scripts/build_nsc_explainer_html.py"
+  publish = "docs/nsc"
+
+[build.environment]
+  PYTHON_VERSION = "3.12"
+
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Frame-Options = "SAMEORIGIN"
+    X-Content-Type-Options = "nosniff"
+    Referrer-Policy = "strict-origin-when-cross-origin"
+
+[[headers]]
+  for = "/index.html"
+  [headers.values]
+    Cache-Control = "public, max-age=300"

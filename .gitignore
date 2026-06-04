@@ -1,0 +1,10 @@
+# Local venv for optional scripts (e.g. scripts/phase01_workbook.py)
+.venv-xlsx/
+.venv/
+.venv-brd/
+.htmlgen/
+__pycache__/
+*.py[cod]
+.DS_Store
+.cursor/
+*.xlsx~
